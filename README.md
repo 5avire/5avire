@@ -1,6 +1,6 @@
  <div align="center">
 
-# Hey, I'm Savvy.
+# Hey, I'm Savvy. (Savon Ghimire)
 
 **STUDENT & DEVELOPER**
 
